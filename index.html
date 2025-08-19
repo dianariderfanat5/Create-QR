@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Create QR</title>
+  <link rel="stylesheet" href="./style.css" />
+  <!-- Лёгкая библиотека для QR кода -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo"> Create QR free </div>
+    <nav class="nav">
+      <a href="#fun">Me</a>
+      <a href="#qr">QR</a>
+      <a href="#gal">Фотографии</a>
+    </nav>
+    <button id="themeToggle" class="btn ghost" aria-label="Сменить тему">🌓</button>
+  </header>
+
+  <main>
+    <section class="hero" id="fun">
+      <h1> Cоздай свой QR 👽</h1>
+      <p> Create your QR code here <b>Free</b> </p>
+      <button id="jokeBtn" class="btn">Мои соцсети 💁‍♂️</button>
+      <p id="joke" class="joke" aria-live="polite"></p>
+      <div class="float-emoji">qr</div>
+      <div class="float-emoji delay-1">qr</div>
+      <div class="float-emoji delay-2">qr</div>
+    </section>
+
+    <section class="card qr" id="qr">
+      <h2>Создать QR код</h2>
+      <p class="muted">Напиши текст или ссылку: (например, <i>https://hunter.ru</i>)</p>
+      <div class="qr-row">
+        <input id="qrText" type="text" placeholder="Введите текст..." />
+        <button id="makeQR" class="btn">Создать QR</button>
+        <button id="clearQR" class="btn ghost">Очистить</button>
+      </div>
+      <div id="qrcode" class="qrcode" aria-label="QR код"></div>
+      <a id="downloadQR" class="btn secondary hidden" download="qr.png">Скачать QR</a>
+    </section>
+
+    <section class="card gallery" id="gal">
+      <h2>MY QR</h2>
+      <div class="grid">
+        <!-- В папку img/ добавляешь свои картинки — меняй src -->
+        <figure class="pic bounce">
+          <img src="./images/myqr.png" alt="Instagram" />
+          <figcaption>My inst:</figcaption>
+        </figure>
+        <figure class="pic wobble">
+          <img src="./images/you.png" alt="You" />
+          <figcaption>You</figcaption>
+        </figure>
+        <figure class="pic tilt">
+          <img src="./images/idol.png" alt="idol" />
+          <figcaption>Idol</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© 2025 Create.QR.free — “QR code generator free” </span>
+  </footer>
+</body>
+</html>
